@@ -8,7 +8,7 @@
 		"test:e2e:show-report": "playwright show-report"
 	},
 	"dependencies": {
-		"hono": "^4.13.23",
+		"hono": "^4.13.28",
 		"luxon": "^3.7.2"
 	},
 	"devDependencies": {
